@@ -1,2 +1,4 @@
-Level 1 is locked with a Caesar shift.
-Good luck, it is basically unbreakable lol.
+Level 1: Caesar shift. Try the possible shifts.
+Level 2: AES-256-CBC. The password is in wordlist.txt.
+Prove a break by opening an Issue on my repository with the sha256 of the flag. Never post the flag itself.
+Good Luck Have Fun!
