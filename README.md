@@ -1,8 +1,20 @@
-# Jordan's Secret Box
+# Rene's Secret Box 
 
-my first docker project!! it prints a secret message that nobody can read.
+This box has two encrypted levels. Run it to see the hints and locked messages.
 
-to run it:
+## Build and run from GitHub
 
-    docker build -t box .
-    docker run --rm box
+```sh
+docker build -t mybox 'https://github.com/Rene-Garcia93/secret-box.git#main'
+docker run --rm mybox
+```
+## Prove a break
+
+After finding a flag, compute its SHA-256 hash:
+
+
+```sh
+
+printf '%s' 'FLAG{your-found-flag}' | sha256sum```
+
+Open an Issue on this repository with the hash and the level you broke. Do not post the flag itself
