@@ -5,7 +5,7 @@ This box has two encrypted levels. Run it to see the hints and locked messages.
 ## Build and run from GitHub
 
 ```sh
-docker build -t mybox 'https://github.com/Rene-Garcia93/secret-box.git#main'
+docker build -t mybox https://github.com/Rene-Garcia93/secret-box.git#main
 docker run --rm mybox
 ```
 ## Prove a break
